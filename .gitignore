@@ -1,0 +1,25 @@
+# Maven generated files
+**/target/
+
+# Node dependencies
+**/node_modules/
+
+# Build output
+**/build/
+**/dist/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+Thumbs.db
+.DS_Store
